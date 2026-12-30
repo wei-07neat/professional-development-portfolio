@@ -1,7 +1,7 @@
 # professional-development-portfolio
 **INTRODUCTION:**
 
-Hi everyone, my name is Ng Wei Bin, from Johor Bahru, Malaysia. I'm current student of Universiti Teknologi Malaysia (UTM), which is the 153th university in the QS ranking in global. In foundation, i study in UTM SPACE and taking course Physical Science. I got my CGPA of 3.97 in foundation, as i failed to score grade-A in Chemistry II in semester 2. I study for Bachelor of Computer science (Computer Network & Security) with Honors in Faculty of Computing. I hope that I can proceed my future career in the field of cyber security 
+Hi everyone, my name is Ng Wei Bin, from Johor Bahru, Malaysia. I'm current student of Universiti Teknologi Malaysia (UTM), which is the 153th university in the QS ranking in global. In foundation, i study in UTM SPACE and taking course Physical Science. I got my CGPA of 3.97 in foundation, as i scored grade A- in Chemistry II in semester 2. I'm studing course Bachelor of Computer science (Computer Network & Security) with Honors in Faculty of Computing. I hope that I can proceed my future career in the field of cyber security 
 
 
 **SKILLS AND INTERESTS:**
