@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./assets/GitHub-banner.png"
+       width="100%"
+       alt="Neatgorilla Cybersecurity Banner"/>
+</p>
+
 # professional-development-portfolio
 **INTRODUCTION:**
 
